@@ -4,8 +4,6 @@
 #linear search:. It has a time complexity of O(n) and O(1) for space complexity. 
 #eg:
 
-"""
-
 array =[1,2,3,4,5]
 x=31
 for i in range(0,len(array)):
@@ -16,8 +14,7 @@ for i in range(0,len(array)):
 else:
     print("x not present in the array")
 
- """
-
+ 
 #Binary search :
 
 #left and right pointers are used in binary search.

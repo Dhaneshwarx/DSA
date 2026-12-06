@@ -1,0 +1,37 @@
+# Time and space Complexity
+
+#time complexity types:
+ 
+O(1) - Constant
+O(n) - Linear
+O(logN) - Lograthmic
+O(NlogN) - Linear Lograthmic
+O(n^2) - Quadratic
+
+
+
+# Big O notation, #theta #omega: Big O notation is important .
+
+# Big O notation and its types:
+
+#O(1) Constant
+
+print("hi") - It will gives one operation (Constant value)
+
+
+#O(n) Linear     **important:**
+
+#best case  - if the element in first position
+#average case  - if the element in middle position
+#worst case  - if the element in last position
+
+'.n= no of operations.'
+
+#O(logN) Lograthmic  
+#O(NlogN) Linear Lograthmic(merge sort) 
+
+#O(n^2) Quadratic
+a= [1, 2, 3, 4, 5]
+for i in a:
+    for j in a:
+        print(i, j) 

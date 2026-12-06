@@ -1,0 +1,25 @@
+##  .isalnum(): is it a letter or digit?
+
+"alnum" = alpha + numeric.
+
+python
+print("a".isalnum())    # True
+print("7".isalnum())    # True
+print(",".isalnum())    # False
+print(" ".isalnum())    # False
+
+
+
+## .lower(): make it lowercase
+python
+print("A".lower())      # a
+print("a".lower())      # a
+print("A".lower() == "a".lower())    # True, so capitals don't matter
+
+
+
+s[left].lower(): just two steps in a row
+python
+s = "Ab"
+s[0]            # "A"   → the character at position 0
+s[0].lower()    # "a"   → then make it lowercase
